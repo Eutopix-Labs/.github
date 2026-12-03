@@ -61,8 +61,9 @@ All of them are listed at [eutopixlabs.io/free-tools](https://eutopixlabs.io/fre
   - **Open-source AI, green hosting.** Open-source models on green-energy
     EU infrastructure. Closed APIs only when nothing else fits, and only
     when we name them.
-  - **No tracking of any sort.** Our apps are paid for by the people
-    who use them. That's the whole arrangement.
+  - **No ads, and your data is not for sale.** Our apps are paid for by
+    the people who use them. Where an app measures installs or usage,
+    its privacy policy says exactly what and why.
 
   ## Get in touch
 
